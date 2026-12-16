@@ -10,21 +10,18 @@ Definition of done: when all automated checks pass with green checkmarks, a team
 
 A task, story, or feature is considered **Done** when all of the following criteria are met:
 
-- [ ] **Code Complete:** All coding tasks and changes have been implemented, and the code is functionally complete.
-- [ ] **Unit Tests Passed:** Unit tests have been written for the code, and they pass successfully without any failures.
-- [ ] **Functional Requirements Met:** The code meets all the defined functional requirements and acceptance criteria.
-- [ ] **Design and Architecture:** The code adheres to the established design and architectural principles and guidelines.
-- [ ] **Code Review Completed:** The code has been reviewed by at least one team member to ensure code quality, readability, and adherence to coding standards.
-- [ ] **Documentation Updated:** Documentation, including code comments, API documentation, and user manuals, has been updated and is accurate.
-- [ ] **Integration Tests Passed:** Integration tests have been performed to validate the interaction of the code with other system components, and they pass successfully.
-- [ ] **Performance Requirements Met:** The code meets the defined performance requirements and operates efficiently within acceptable limits.
-- [ ] **Security Measures Implemented:** Appropriate security measures have been implemented to protect against common vulnerabilities and adhere to security standards.
-- [ ] **User Interface / Experience Checked:** The user interface and experience have been reviewed and tested to ensure usability, consistency, and a positive user journey.
-- [ ] **Regression Testing Conducted:** Regression tests have been executed to ensure that the new changes do not introduce any unexpected issues or regressions in existing functionality.
-- [ ] **Deployment Ready:** The code is ready for deployment to the target environment, including any necessary configuration changes, environment setup, and dependencies.
-- [ ] **Stakeholder Approval:** The stakeholders, including the product owner or client, have reviewed and approved the work, and any feedback or required changes have been addressed.
-- [ ] **Technical Debt Addressed:** Any identified technical debt or outstanding issues have been resolved or documented for future iterations.
-- [ ] **Peer Verification:** Another team member has verified that all the criteria mentioned above have been met and signed off on the completion of the work.
+### Development & Testing
+- [ ] **Code Complete:** All tasks for the issue are implemented in the web app and meet the functional requirements and acceptance criteria.
+- [ ] **JUnit Tests Passed:** Relevant JUnit unit tests are written and pass without failures.
+- [ ] **Manual & UI/UX Testing:** Manual testing has been completed across the affected web views/flows to verify behavior, layout/responsiveness, and edge cases with no regressions.
+- [ ] **Code Quality & Documentation:** Code follows team style guidelines (no leftover debug statements or dead code), and relevant comments or `README` instructions are updated.
+
+### Pull Requests, Reviews & Branching
+- [ ] **Feature Branch & PR:** Work is completed on a dedicated branch off `dev`/`staging` (no direct pushes to `dev`/`staging` or `main`) and opened as a Pull Request targeting `dev`/`staging`.
+- [ ] **PR Linked & Described:** The PR summarizes the changes and links to the related issue.
+- [ ] **Peer Review & Admin Merge:** At least one teammate reviews the code and tests, all review comments are addressed, and the **GitHub Admin** merges the PR after approval.
+- [ ] **Staging & Release Verification:** Changes are verified on `dev`/`staging` before merging into `main` for release.
+
 
 TaskBoard Link
 -------------------------------------------------------------------------
