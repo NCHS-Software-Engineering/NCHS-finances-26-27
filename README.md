@@ -19,8 +19,10 @@ A task, story, or feature is considered **Done** when all of the following crite
 ### Pull Requests, Reviews & Branching
 - [ ] **Feature Branch & PR:** Work is completed on a dedicated branch off `dev`/`staging` (no direct pushes to `dev`/`staging` or `main`) and opened as a Pull Request targeting `dev`/`staging`.
 - [ ] **PR Linked & Described:** The PR summarizes the changes and links to the related issue.
-- [ ] **Peer Review & Admin Merge:** At least one teammate reviews the code and tests, all review comments are addressed, and the **GitHub Admin** merges the PR after approval.
+- [ ] **GitHub Pull Request Review:** At least one teammate submits a formal GitHub review (**Approve** or **Request changes**). Any **Request changes** feedback or inline comments must be resolved and re-reviewed before the PR is considered ready.
+- [ ] **Required Approvals & Admin Merge:** The PR has the required approval(s) in place, and the **GitHub Admin** merges it into `dev`/`staging` (no self-merges).
 - [ ] **Staging & Release Verification:** Changes are verified on `dev`/`staging` before merging into `main` for release.
+
 
 
 TaskBoard Link
